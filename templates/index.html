@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fake Twitter Profile Detector</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+</head>
+<body>
+    <h1>Check if Twitter Account is Fake</h1>
+    <form method="POST">
+        <input type="text" name="username" placeholder="Enter Twitter username" required />
+        <button type="submit">Check</button>
+    </form>
+    {% if result %}
+        <h2>Prediction: {{ result }}</h2>
+    {% endif %}
+</body>
+</html>
